@@ -10,4 +10,4 @@ spring:
     config:
       server:
         native:
-          search-locations: ${CONFIG_REPO_PATH}
+          search-locations: ${CONFIG_REPO_PATH:file:///C:/DevAPIX/config-repo/}
